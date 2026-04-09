@@ -68,7 +68,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-terser": "^1.0.0",
     "rollup": "^4.9.6",
     "rollup-plugin-copy": "^3.5.0"
   },
